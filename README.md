@@ -14,7 +14,7 @@
 
   <a href="https://github.com/faizanshafi25">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=48&lines=BCA+student+from+Srinagar;Currently+learning+JavaScript;HTML+%2B+CSS+done%2C+Node.js+is+next;Turning+curiosity+into+code"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=48&lines=BCA+student+from+Srinagar;Currently+learning+JavaScript;HTML+%2B+CSS+done%2C+Node.js+is+next;Aiming+for+AI+engineering+and+FDE+roles;Turning+curiosity+into+code"
       alt="Typing animation: currently learning JavaScript"
     />
   </a>
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/HTML5-DONE-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 done"/>
     <img src="https://img.shields.io/badge/CSS3-DONE-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3 done"/>
     <img src="https://img.shields.io/badge/JAVASCRIPT-LEARNING-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript learning"/>
-    <img src="https://img.shields.io/badge/NEXT-NODE.JS-38BDF8?style=flat-square" alt="Next: DOM"/>
+    <img src="https://img.shields.io/badge/NEXT-NODE.JS-38BDF8?style=flat-square" alt="Next: Node.js"/>
   </p>
 
   <p>
@@ -42,13 +42,13 @@
 
 ## About
 
-I'm a BCA student in Srinagar, building a solid foundation in web development one project at a time. I like understanding how websites work behind the scenes, and I learn best by experimenting with code and applying what I study.
+I'm a BCA student in Srinagar, building a solid foundation in web development one project at a time. I like understanding how websites work behind the scenes, and I learn best by experimenting with code and applying what I study. My long-term aim is to become an AI engineer and a forward deployed engineer.
 
 | | |
 |:--|:--|
 | **Education** | Bachelor of Computer Applications (BCA) |
 | **Location** | Srinagar, Jammu and Kashmir, India |
-| **Focus** | JavaScript fundamentals and front-end development |
+| **Focus** | Looking forward to becoming an AI Engineer and a Forward Deployed Engineer (FDE) |
 | **Approach** | Learn the fundamentals, practise consistently, build projects |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -56,7 +56,7 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 ## Learning Journey
 
 <div align="center">
-  <img src="assets/journey.svg" width="100%" alt="Learning journey: HTML and CSS completed, JavaScript in progress, then DOM, React and Node.js"/>
+  <img src="assets/journey.svg" width="100%" alt="Learning journey: HTML and CSS completed, JavaScript in progress, then Node.js, PHP and Python"/>
 </div>
 
 <br>
@@ -72,18 +72,16 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 | CSS fundamentals, selectors, and layout basics | Variables, data types, and operators |
 | Styling and organizing web pages | Programming logic and problem-solving |
 | Git and GitHub basics | How JavaScript works with web pages |
-| A personal portfolio built with HTML and CSS | Writing cleaner, better-organized code |
+| A personal resume website built with HTML, CSS and JavaScript | Writing cleaner, better-organized code |
 
 | Stage | Learning area | Status |
 |:--|:--|:--|
 | 01 | HTML fundamentals | Completed |
 | 02 | CSS fundamentals | Completed |
 | 03 | JavaScript fundamentals | **In progress** |
-| 04 | DOM manipulation | Up next |
-| 05 | Browser APIs and asynchronous JavaScript | Planned |
-| 06 | React and modern front-end development | Planned |
-| 07 | Node.js and back-end fundamentals | Planned |
-| 08 | Complete web applications | Long-term goal |
+| 04 | Node.js and back-end fundamentals | Up next |
+| 05 | PHP and server-side web development | Planned |
+| 06 | Python basics, including dictionaries | Planned |
 
 </details>
 
@@ -95,15 +93,20 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="34%">
       <b>Using now</b><br><br>
       <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, Visual Studio Code"/><br><br>
       <sub>HTML5 · CSS3 · JavaScript (learning)<br>Git · GitHub · VS Code</sub>
     </td>
-    <td align="center" width="50%">
-      <b>On the roadmap</b><br><br>
-      <img src="https://skillicons.dev/icons?i=react,nodejs,python&theme=dark" alt="React, Node.js, Python"/><br><br>
-      <sub>React · Node.js · Python<br>Next, once the JavaScript fundamentals are solid</sub>
+    <td align="center" width="33%">
+      <b>Roadmap: AI</b><br><br>
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python"/><br><br>
+      <sub>AI Engineering · FDE<br>The long-term direction</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>Roadmap: Web development</b><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,php,nodejs&theme=dark" alt="HTML, CSS, JavaScript, PHP, Node.js"/><br><br>
+      <sub>HTML · CSS · JS · PHP · Node.js</sub>
     </td>
   </tr>
 </table>
@@ -118,12 +121,8 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 
 <div align="center">
 
-<a href="https://github.com/faizanshafi25/ASC-SEC-Project">
-  <img src="assets/project-portfolio.svg" width="48%" alt="ASC-SEC-Project: a personal portfolio website built with HTML and CSS"/>
-</a>
-&nbsp;
 <a href="https://faizanshafi25.github.io/Resume/">
-  <img src="assets/project-resume.svg" width="48%" alt="My Personal Resume: a personal resume website built with HTML, CSS and JavaScript"/>
+  <img src="assets/project-resume.svg" width="55%" alt="My Personal Resume: a personal resume website built with HTML, CSS and JavaScript"/>
 </a>
 
 </div>
@@ -134,10 +133,10 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 
 | Short-term | Long-term |
 |:--|:--|
-| Build a strong foundation in programming | Learn modern front-end development with React |
-| Get confident with JavaScript and DOM manipulation | Explore back-end development and databases |
-| Create responsive, interactive websites | Build complete projects independently |
-| Keep building and publishing projects | Contribute to open-source projects |
+| Build a strong foundation in programming | Become an AI Engineer |
+| Learn JavaScript, then start PHP and Node.js | Build and ship real AI-powered applications |
+| Complete my BCA with solid fundamentals | Grow into a Forward Deployed Engineer, working directly with customers |
+| Build and publish responsive front-end projects on GitHub | Keep learning and contributing to open source along the way |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -146,7 +145,13 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 <div align="center">
 
 <a href="https://github.com/faizanshafi25">
-  <img src="assets/stats.svg" width="85%" alt="GitHub contributions, commits, pull requests, repositories and streaks for faizanshafi25"/>
+  <img src="assets/stats.svg" width="85%" alt="GitHub contributions, commits, pull requests and repositories for faizanshafi25"/>
+</a>
+
+<br>
+
+<a href="https://github.com/faizanshafi25">
+  <img src="assets/streak.svg" width="85%" alt="GitHub current and longest contribution streak for faizanshafi25"/>
 </a>
 
 </div>
