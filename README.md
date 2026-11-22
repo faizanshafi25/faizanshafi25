@@ -14,7 +14,7 @@
 
   <a href="https://github.com/faizanshafi25">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=48&lines=BCA+student+from+Srinagar;Currently+learning+JavaScript;HTML+%2B+CSS+done%2C+DOM+is+next;Turning+curiosity+into+code"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=48&lines=BCA+student+from+Srinagar;Currently+learning+JavaScript;HTML+%2B+CSS+done%2C+Node.js+is+next;Turning+curiosity+into+code"
       alt="Typing animation: currently learning JavaScript"
     />
   </a>
@@ -23,7 +23,7 @@
     <img src="https://img.shields.io/badge/HTML5-DONE-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 done"/>
     <img src="https://img.shields.io/badge/CSS3-DONE-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3 done"/>
     <img src="https://img.shields.io/badge/JAVASCRIPT-LEARNING-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript learning"/>
-    <img src="https://img.shields.io/badge/NEXT-DOM-38BDF8?style=flat-square" alt="Next: DOM"/>
+    <img src="https://img.shields.io/badge/NEXT-NODE.JS-38BDF8?style=flat-square" alt="Next: DOM"/>
   </p>
 
   <p>
