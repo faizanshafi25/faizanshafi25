@@ -9,11 +9,11 @@
   <text x="600" y="50" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">@faizanshafi25 · last 12 months</text>
   <rect x="40" y="78" width="274" height="88" rx="12" fill="#0E2A40" fill-opacity="0.6" stroke="#123B55"/>
   <text x="58" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Current streak</text>
-  <text x="58" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#38BDF8">47 days</text>
+  <text x="58" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#38BDF8">48 days</text>
   <text x="58" y="155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Since Oct 20</text>
   <rect x="326" y="78" width="274" height="88" rx="12" fill="#0E2A40" fill-opacity="0.6" stroke="#123B55"/>
   <text x="344" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Longest streak</text>
-  <text x="344" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#38BDF8">47 days</text>
-  <text x="344" y="155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Oct 20 - Dec 5</text>
+  <text x="344" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#38BDF8">48 days</text>
+  <text x="344" y="155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">Oct 20 - Dec 6</text>
   <text x="40" y="190" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#64748B">A day with no activity yet today does not break the current streak.</text>
 </svg>
