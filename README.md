@@ -150,9 +150,6 @@ I'm a BCA student in Srinagar, building a solid foundation in web development on
 
 <br>
 
-<a href="https://github.com/faizanshafi25">
-  <img src="assets/streak.svg" width="85%" alt="GitHub current and longest contribution streak for faizanshafi25"/>
-</a>
 
 </div>
 
